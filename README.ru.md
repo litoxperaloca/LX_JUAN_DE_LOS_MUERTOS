@@ -49,7 +49,7 @@
 
 | | Геймпад | Клавиатура и мышь |
 |---|---|---|
-| Круговое меню | Меню жестов (крестовина вниз), правый стик и A, B назад | F8 или меню жестов, клик, правая кнопка назад |
+| Круговое меню | Меню жестов (крестовина вниз), правый стик и A, B назад | F8 (или свободная клавиша, если её занял другой мод) или меню жестов, клик, правая кнопка назад |
 | Оплата | Крестовина, A ещё один, X всё или ничего, LB подобрать, Y заплатить, B выйти | Клик ещё один, правая кнопка убрать один, кнопки внизу; или стрелки, Enter заплатить, Escape выйти |
 
 <h3><img src=".github/img/t-instalar.ru.svg" alt="Установка" width="100%"></h3>
@@ -57,7 +57,7 @@
 **Требует:** [LX Taxi Driver](https://github.com/litoxperaloca/LX_TaxiDriver), [ZombieBuddy](https://steamcommunity.com/sharedfiles/filedetails/?id=3619862853), [Bandits 2](https://steamcommunity.com/sharedfiles/filedetails/?id=3268487204).<br>
 **По желанию:** [Guns of Marz](https://steamcommunity.com/sharedfiles/filedetails/?id=3722134990).
 
-1. **Скачайте оба ZIP.** Ни этого мода, ни LX Taxi Driver в Steam пока нет: скачайте [этот](https://github.com/litoxperaloca/LX_JUAN_DE_LOS_MUERTOS/archive/refs/heads/main.zip) и [LX Taxi Driver](https://github.com/litoxperaloca/LX_TaxiDriver/archive/refs/heads/main.zip) 0.3.0 или новее и скопируйте их к своим модам, как описано ниже. В Steam подпишитесь на [ZombieBuddy](https://steamcommunity.com/sharedfiles/filedetails/?id=3619862853) и [Bandits 2](https://steamcommunity.com/sharedfiles/filedetails/?id=3268487204).
+1. **Скачайте оба ZIP.** Ни этого мода, ни LX Taxi Driver в Steam пока нет: скачайте [этот](https://github.com/litoxperaloca/LX_JUAN_DE_LOS_MUERTOS/archive/refs/heads/main.zip) и [LX Taxi Driver](https://github.com/litoxperaloca/LX_TaxiDriver/archive/refs/heads/main.zip) 0.3.1 или новее и скопируйте их к своим модам, как описано ниже. В Steam подпишитесь на [ZombieBuddy](https://steamcommunity.com/sharedfiles/filedetails/?id=3619862853) и [Bandits 2](https://steamcommunity.com/sharedfiles/filedetails/?id=3268487204).
 2. **LX ставьте ниже.** В разделе **Mods** главного меню включите все, этот после LX Taxi Driver, ZombieBuddy и Bandits 2. В `mod.info` это уже указано. Достаточно включить один раз для всех игроков. У сохранений свой список модов: измените его и там.
 3. **Разрешите загрузку в ZombieBuddy.** В первый раз он спросит, можно ли загрузить Java-часть LX Taxi Driver. Без неё фургон не поедет.
 

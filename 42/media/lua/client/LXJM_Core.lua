@@ -10,10 +10,12 @@ require "LXTD_Money"
 require "LXTD_Trips"
 require "LXTD_Deal"
 require "LXTD_Wheel"
+require "LXTD_People"
+require "LXTD_Keys"
 
 -- Sin TaxiDriver (o con uno viejo) no hay nada que hacer: los demas archivos se cortan al ver que falta LXJM.
-if not LXTD or not LXTD.Wheel or not LXTD.Deal or not LXTD.Money then
-    print("[LX_JUAN_DE_LOS_MUERTOS] falta LX_TaxiDriver 0.3.0 o mas nuevo: el mod queda apagado")
+if not LXTD or not LXTD.Wheel or not LXTD.Deal or not LXTD.Money or not LXTD.Keys then
+    print("[LX_JUAN_DE_LOS_MUERTOS] falta LX_TaxiDriver 0.3.1 o mas nuevo: el mod queda apagado")
     return
 end
 

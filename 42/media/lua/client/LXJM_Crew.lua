@@ -454,6 +454,12 @@ function Crew.shot(body, attacker)
     for _, member in pairs(members) do if member.body == body then member.shot = true end end
 end
 
+-- Ese cuerpo es de uno de ellos.
+function Crew.has(body)
+    for _, member in pairs(members) do if member.body == body then return true end end
+    return false
+end
+
 -- Devuelve true si el muerto era uno de ellos.
 function Crew.died(body)
     for _, member in pairs(members) do

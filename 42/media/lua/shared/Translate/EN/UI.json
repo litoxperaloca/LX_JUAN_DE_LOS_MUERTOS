@@ -12,6 +12,7 @@
     "UI_LXJM_banned": "Juan will not work for you for another %1 h.",
     "UI_LXJM_same_building": "Juan's people are already on their way to this building.",
     "UI_LXJM_outside": "You have to call from inside the building you want cleaned.",
+    "UI_LXJM_refuge": "No need in the hideout: Extraction Mode already keeps it free of zombies.",
     "UI_LXJM_radio_none": "You need a walkie-talkie or radio.",
     "UI_LXJM_nobody_called": "You have not called Juan.",
     "UI_LXJM_already_here": "They are already here.",
@@ -137,5 +138,5 @@
     "UI_LXJM_opt_chat": "What they shout",
     "UI_LXJM_opt_chat_tip": "Text above their heads while they work.",
     "UI_LXJM_opt_key": "Open the wheel",
-    "UI_LXJM_opt_key_tip": "Keyboard only. With a gamepad, open it from the emote wheel."
+    "UI_LXJM_opt_key_tip": "Keyboard only. With a gamepad, open it from the emote wheel. If another mod already uses this key, the wheel takes a free one and tells you."
 }

@@ -49,7 +49,7 @@ Todo se puede hacer con mando, con mouse o con teclado y mouse, de uno a cuatro 
 
 | | Mando | Teclado y mouse |
 |---|---|---|
-| Menú circular | El de gestos (cruceta abajo), stick derecho y A, B vuelve | F8 o el de gestos, clic, clic derecho vuelve |
+| Menú circular | El de gestos (cruceta abajo), stick derecho y A, B vuelve | F8 (o una libre, si la usa otro mod) o el de gestos, clic, clic derecho vuelve |
 | Pago | Cruceta, A suma uno, X todo o nada, LB elige solo, Y paga, B sale | Clic suma uno, clic derecho saca uno, botones de abajo; o flechas, Enter paga, Escape sale |
 
 <h3><img src=".github/img/t-instalar.es.svg" alt="Instalación" width="100%"></h3>
@@ -57,7 +57,7 @@ Todo se puede hacer con mando, con mouse o con teclado y mouse, de uno a cuatro 
 **Necesita:** [LX Taxi Driver](https://github.com/litoxperaloca/LX_TaxiDriver), [ZombieBuddy](https://steamcommunity.com/sharedfiles/filedetails/?id=3619862853), [Bandits 2](https://steamcommunity.com/sharedfiles/filedetails/?id=3268487204).<br>
 **Opcional:** [Guns of Marz](https://steamcommunity.com/sharedfiles/filedetails/?id=3722134990).
 
-1. **Bajá los dos ZIP.** Ni este ni LX Taxi Driver están todavía en Steam: descargá [este](https://github.com/litoxperaloca/LX_JUAN_DE_LOS_MUERTOS/archive/refs/heads/main.zip) y [LX Taxi Driver](https://github.com/litoxperaloca/LX_TaxiDriver/archive/refs/heads/main.zip) 0.3.0 o más nuevo, y copialos a tus mods, como se explica más abajo. En Steam, suscribite a [ZombieBuddy](https://steamcommunity.com/sharedfiles/filedetails/?id=3619862853) y [Bandits 2](https://steamcommunity.com/sharedfiles/filedetails/?id=3268487204).
+1. **Bajá los dos ZIP.** Ni este ni LX Taxi Driver están todavía en Steam: descargá [este](https://github.com/litoxperaloca/LX_JUAN_DE_LOS_MUERTOS/archive/refs/heads/main.zip) y [LX Taxi Driver](https://github.com/litoxperaloca/LX_TaxiDriver/archive/refs/heads/main.zip) 0.3.1 o más nuevo, y copialos a tus mods, como se explica más abajo. En Steam, suscribite a [ZombieBuddy](https://steamcommunity.com/sharedfiles/filedetails/?id=3619862853) y [Bandits 2](https://steamcommunity.com/sharedfiles/filedetails/?id=3268487204).
 2. **Poné el LX abajo.** En **Mods**, en el menú principal, activá todos y dejá este después de LX Taxi Driver, ZombieBuddy y Bandits 2. El `mod.info` ya lo declara. Con activarlo una vez alcanza para todos los jugadores. Las partidas guardadas tienen su propia lista: cambiala también ahí.
 3. **Decile que sí a ZombieBuddy.** La primera vez pregunta si puede cargar la parte en Java de LX Taxi Driver. Sin eso, la van no puede manejar.
 

@@ -249,6 +249,7 @@ function Jobs.canCall(player)
     if not cfg.each and #Jobs.list > 0 or ownedBy(num) then return false, text("busy") end
     local hours = Jobs.banned(player)
     if hours then return false, text("banned", tostring(hours)) end
+    if LXTD.inRefuge(player:getX(), player:getY()) then return false, text("refuge") end
     local def = LXJM.buildingOf(player)
     if not def then return false, text("outside") end
     for _, job in ipairs(Jobs.list) do if job.building == nameOf(def) then return false, text("same_building") end end
@@ -333,7 +334,7 @@ local function scan(job)
     local found, out, list = {}, 0, getCell():getZombieList()
     for i = 0, list:size() - 1 do
         local zombie = list:get(i)
-        if not zombie:isDead() and inside(job, zombie) and not zombie:getVariableBoolean("Bandit") and not zombie:isReanimatedForGrappleOnly() then
+        if not zombie:isDead() and inside(job, zombie) and LXTD.isZombie(zombie) then
             if job.given[zombie] then out = out + 1 else found[#found + 1] = zombie end
         end
     end
@@ -352,6 +353,7 @@ end
 
 -- Lo que nadie pudo alcanzar: un tiro que entra por donde puede.
 local function snipe(job, zombie)
+    if zombie:isDead() then return end -- dos que buscaban al mismo se cansan a la vez
     local gun = Crew.rifle()
     local item = gun and instanceItem(gun.name)
     if not item then return zombie:setHealth(0) end
@@ -806,14 +808,19 @@ local function jobOf(body)
     return found
 end
 
--- Los que matan los jugadores no se cobran, pero son menos para buscar.
+-- Lo mato la gente de otro mod: un companiero, o uno de Bandits que no es de la cuadrilla.
+local function byOthers(attacker)
+    return attacker ~= nil and instanceof(attacker, "IsoZombie") and not LXTD.isZombie(attacker) and not Crew.has(attacker)
+end
+
+-- Los que matan los jugadores o sus companieros no se cobran, pero son menos para buscar.
 local function onZombieDead(body)
     if Crew.died(body) then return end
-    if #Jobs.list == 0 or body:getVariableBoolean("Bandit") then return end
+    if #Jobs.list == 0 or not LXTD.isZombie(body) then return end
     local job, killer = jobOf(body)
     if not job then return end
     if job.left and job.left > 0 and not job.given[body] then job.left = job.left - 1 end
-    if LXJM.isPlayer(body:getAttackedBy()) then return end
+    if LXJM.isPlayer(body:getAttackedBy()) or byOthers(body:getAttackedBy()) then return end
     job.kills = job.kills + 1
     if ZombRand(4) == 0 then
         if not killer or not killer.body then killer = Crew.boss(job) end

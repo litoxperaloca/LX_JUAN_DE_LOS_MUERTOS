@@ -12,6 +12,7 @@
     "UI_LXJM_banned": "Juan no te atiende por %1 h más.",
     "UI_LXJM_same_building": "La gente de Juan ya se ocupa de este edificio.",
     "UI_LXJM_outside": "Tienes que llamar desde adentro del edificio que quieres limpiar.",
+    "UI_LXJM_refuge": "En el refugio no hace falta: Extraction Mode ya lo mantiene sin zombis.",
     "UI_LXJM_radio_none": "Necesitas un walkie o una radio.",
     "UI_LXJM_nobody_called": "No llamaste a Juan.",
     "UI_LXJM_already_here": "Ya están acá.",
@@ -137,5 +138,5 @@
     "UI_LXJM_opt_chat": "Lo que gritan",
     "UI_LXJM_opt_chat_tip": "Texto arriba de sus cabezas mientras trabajan.",
     "UI_LXJM_opt_key": "Abrir el menú circular",
-    "UI_LXJM_opt_key_tip": "Solo teclado. Con mando, se abre desde el menú circular de gestos."
+    "UI_LXJM_opt_key_tip": "Solo teclado. Con mando, se abre desde el menú circular de gestos. Si otro mod ya usa esta tecla, el menú pasa a una libre y te avisa."
 }
