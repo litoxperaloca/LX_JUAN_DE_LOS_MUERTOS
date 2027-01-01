@@ -1,0 +1,14 @@
+name=LX Juan de los Muertos [B42]
+id=LX_JUAN_DE_LOS_MUERTOS
+author=litoxperaloca
+description=[EN] Juan of the Dead, we kill your loved ones. Call him on any walkie-talkie, radio or transmitter from inside a building: a van pulls up, four Cubans with AK-47s get out, kill every zombie in the building and charge you in items. If you don't pay, they try to kill you. Single-player and split-screen, keyboard and gamepad.
+description=<LINE>
+description=[ES] Juan de los Muertos, matamos a sus seres queridos. Llamalo con cualquier walkie, radio o transmisor desde adentro de un edificio: llega una van, se bajan cuatro cubanos con AK-47, matan a todos los zombis que haya ahí y te cobran con cosas. Si no pagás, intentan matarte. Un jugador y pantalla dividida, teclado y mando.
+description=<LINE>
+description=[RU] Хуан Мертвецов: убиваем ваших близких. Вызовите его по любой рации, радио или передатчику из здания: подъедет фургон, выйдут четверо кубинцев с АК-47, убьют всех зомби в здании и возьмут плату вещами. Не заплатите, и они попробуют убить вас. Одиночная игра и разделённый экран, клавиатура и геймпад.
+modversion=0.2.0
+versionMin=42.23
+poster=poster.png
+icon=icon.png
+require=\LX_TaxiDriver,\Bandits2
+loadModAfter=\ZombieBuddy,\Bandits2,\LX_BanditsSplit,\GunsOfMarz,\LX_TaxiDriver

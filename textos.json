@@ -1,0 +1,836 @@
+{
+  "UI_LXJM_name": {
+    "EN": "Juan de los Muertos",
+    "ES": "Juan de los Muertos",
+    "AR": "Juan de los Muertos",
+    "RU": "Juan de los Muertos"
+  },
+  "UI_LXJM_desc": {
+    "EN": "Call Juan with any walkie-talkie, radio or transmitter from inside a building: four Cubans come in a van, kill every zombie in there and charge you in items. Where the van comes from, its speed and whether the radio needs power are set in the LX Taxi Driver options.",
+    "ES": "Llama a Juan con cualquier walkie, radio o transmisor desde adentro de un edificio: cuatro cubanos vienen en una van, matan a todos los zombis que haya ahí y te cobran con cosas. De dónde sale la van, su velocidad y si la radio necesita pila se eligen en las opciones de LX Taxi Driver.",
+    "AR": "Llamá a Juan con cualquier walkie, radio o transmisor desde adentro de un edificio: cuatro cubanos vienen en una van, matan a todos los zombis que haya ahí y te cobran con cosas. De dónde sale la van, su velocidad y si la radio necesita pila se eligen en las opciones de LX Taxi Driver.",
+    "RU": "Вызовите Хуана по любой рации, радио или передатчику, находясь в здании: четверо кубинцев приедут на фургоне, перебьют там всех зомби и возьмут плату вещами. Откуда выезжает фургон, его скорость и нужно ли питание рации, задаётся в настройках LX Taxi Driver."
+  },
+  "UI_LXJM_no_java": {
+    "EN": "LX Taxi Driver is not running its Java part: allow it in ZombieBuddy and restart.",
+    "ES": "LX Taxi Driver no tiene activa su parte Java: permítela en ZombieBuddy y reinicia el juego.",
+    "AR": "LX Taxi Driver no tiene activa su parte Java: permitila en ZombieBuddy y reiniciá el juego.",
+    "RU": "Java-часть LX Taxi Driver не работает: разрешите её в ZombieBuddy и перезапустите игру."
+  },
+  "UI_LXJM_no_multiplayer": {
+    "EN": "Juan only works in single-player and split-screen.",
+    "ES": "Juan solo atiende en un jugador y pantalla dividida.",
+    "AR": "Juan solo atiende en un jugador y pantalla dividida.",
+    "RU": "Хуан работает только в одиночной игре и на разделённом экране."
+  },
+  "UI_LXJM_no_bandits": {
+    "EN": "Needs the Bandits 2 mod.",
+    "ES": "Necesita el mod Bandits 2.",
+    "AR": "Necesita el mod Bandits 2.",
+    "RU": "Нужен мод Bandits 2."
+  },
+  "UI_LXJM_no_bandits_notice": {
+    "EN": "Juan de los Muertos: the Bandits 2 mod is missing, so Juan cannot come.",
+    "ES": "Juan de los Muertos: falta el mod Bandits 2, así que Juan no puede venir.",
+    "AR": "Juan de los Muertos: falta el mod Bandits 2, así que Juan no puede venir.",
+    "RU": "Juan de los Muertos: нет мода Bandits 2, Хуан не приедет."
+  },
+  "UI_LXJM_loading": {
+    "EN": "The streets are still loading. Try again in a moment.",
+    "ES": "Todavía se están cargando las calles. Prueba en un momento.",
+    "AR": "Todavía se están cargando las calles. Probá en un momento.",
+    "RU": "Улицы ещё загружаются. Попробуйте чуть позже."
+  },
+  "UI_LXJM_no_streets": {
+    "EN": "This map has no streets the van can use.",
+    "ES": "Este mapa no tiene calles por las que pueda venir la van.",
+    "AR": "Este mapa no tiene calles por las que pueda venir la van.",
+    "RU": "На этой карте нет улиц для фургона."
+  },
+  "UI_LXJM_fighting": {
+    "EN": "They are busy trying to kill you.",
+    "ES": "Están ocupados tratando de matarte.",
+    "AR": "Están ocupados tratando de matarte.",
+    "RU": "Они заняты: пытаются вас убить."
+  },
+  "UI_LXJM_busy": {
+    "EN": "Juan is already on a job.",
+    "ES": "Juan ya está con un trabajo.",
+    "AR": "Juan ya está con un trabajo.",
+    "RU": "Хуан уже на выезде."
+  },
+  "UI_LXJM_banned": {
+    "EN": "Juan will not work for you for another %1 h.",
+    "ES": "Juan no te atiende por %1 h más.",
+    "AR": "Juan no te atiende por %1 h más.",
+    "RU": "Хуан не будет на вас работать ещё %1 ч."
+  },
+  "UI_LXJM_same_building": {
+    "EN": "Juan's people are already on their way to this building.",
+    "ES": "La gente de Juan ya se ocupa de este edificio.",
+    "AR": "La gente de Juan ya se ocupa de este edificio.",
+    "RU": "Люди Хуана уже занимаются этим зданием."
+  },
+  "UI_LXJM_outside": {
+    "EN": "You have to call from inside the building you want cleaned.",
+    "ES": "Tienes que llamar desde adentro del edificio que quieres limpiar.",
+    "AR": "Tenés que llamar desde adentro del edificio que querés limpiar.",
+    "RU": "Звонить нужно изнутри здания, которое надо зачистить."
+  },
+  "UI_LXJM_radio_none": {
+    "EN": "You need a walkie-talkie or radio.",
+    "ES": "Necesitas un walkie o una radio.",
+    "AR": "Necesitás un walkie o una radio.",
+    "RU": "Нужна рация или радио."
+  },
+  "UI_LXJM_nobody_called": {
+    "EN": "You have not called Juan.",
+    "ES": "No llamaste a Juan.",
+    "AR": "No llamaste a Juan.",
+    "RU": "Вы не вызывали Хуана."
+  },
+  "UI_LXJM_already_here": {
+    "EN": "They are already here.",
+    "ES": "Ya están acá.",
+    "AR": "Ya están acá.",
+    "RU": "Они уже здесь."
+  },
+  "UI_LXJM_nothing_due": {
+    "EN": "You do not owe anything yet.",
+    "ES": "Todavía no debes nada.",
+    "AR": "Todavía no debés nada.",
+    "RU": "Вы пока ничего не должны."
+  },
+  "UI_LXJM_get_closer": {
+    "EN": "Get closer to Juan or the van.",
+    "ES": "Acércate a Juan o a la van.",
+    "AR": "Acercate a Juan o a la van.",
+    "RU": "Подойдите к Хуану или к фургону."
+  },
+  "UI_LXJM_menu_call": {
+    "EN": "Call Juan",
+    "ES": "Llamar a Juan",
+    "AR": "Llamar a Juan",
+    "RU": "Вызвать Хуана"
+  },
+  "UI_LXJM_menu_cancel": {
+    "EN": "Cancel the visit",
+    "ES": "Cancelar la visita",
+    "AR": "Cancelar la visita",
+    "RU": "Отменить вызов"
+  },
+  "UI_LXJM_menu_coming": {
+    "EN": "Juan is coming: %1, %2",
+    "ES": "Juan viene en camino: %1, %2",
+    "AR": "Juan viene en camino: %1, %2",
+    "RU": "Хуан едет: %1, %2"
+  },
+  "UI_LXJM_menu_pay": {
+    "EN": "Pay Juan",
+    "ES": "Pagarle a Juan",
+    "AR": "Pagarle a Juan",
+    "RU": "Заплатить Хуану"
+  },
+  "UI_LXJM_menu_refuse": {
+    "EN": "Refuse to pay",
+    "ES": "No pagarle",
+    "AR": "No pagarle",
+    "RU": "Не платить"
+  },
+  "UI_LXJM_refuse_yes": {
+    "EN": "Tell him no",
+    "ES": "Decirle que no",
+    "AR": "Decirle que no",
+    "RU": "Отказать"
+  },
+  "UI_LXJM_refuse_warn": {
+    "EN": "All four will try to kill you",
+    "ES": "Los cuatro van a intentar matarte",
+    "AR": "Los cuatro van a intentar matarte",
+    "RU": "Все четверо попытаются вас убить"
+  },
+  "UI_LXJM_refuse_no": {
+    "EN": "Better not",
+    "ES": "Mejor no",
+    "AR": "Mejor no",
+    "RU": "Лучше не надо"
+  },
+  "UI_LXJM_hud_show": {
+    "EN": "Show the counter",
+    "ES": "Mostrar el marcador",
+    "AR": "Mostrar el marcador",
+    "RU": "Показать счётчик"
+  },
+  "UI_LXJM_hud_hide": {
+    "EN": "Hide the counter",
+    "ES": "Ocultar el marcador",
+    "AR": "Ocultar el marcador",
+    "RU": "Скрыть счётчик"
+  },
+  "UI_LXJM_rate": {
+    "EN": "%1 tokens per visit, %2 per zombie",
+    "ES": "%1 fichas la visita, %2 por muerto",
+    "AR": "%1 fichas la visita, %2 por muerto",
+    "RU": "%1 жет. за выезд, %2 за зомби"
+  },
+  "UI_LXJM_free": {
+    "EN": "Free",
+    "ES": "Gratis",
+    "AR": "Gratis",
+    "RU": "Бесплатно"
+  },
+  "UI_LXJM_menu_hud": {
+    "EN": "Counter",
+    "ES": "Marcador",
+    "AR": "Marcador",
+    "RU": "Счётчик"
+  },
+  "UI_LXJM_place_top": {
+    "EN": "Top",
+    "ES": "Arriba",
+    "AR": "Arriba",
+    "RU": "Сверху"
+  },
+  "UI_LXJM_place_topleft": {
+    "EN": "Top left",
+    "ES": "Arriba a la izquierda",
+    "AR": "Arriba a la izquierda",
+    "RU": "Сверху слева"
+  },
+  "UI_LXJM_place_topright": {
+    "EN": "Top right",
+    "ES": "Arriba a la derecha",
+    "AR": "Arriba a la derecha",
+    "RU": "Сверху справа"
+  },
+  "UI_LXJM_place_left": {
+    "EN": "Bottom left",
+    "ES": "Abajo a la izquierda",
+    "AR": "Abajo a la izquierda",
+    "RU": "Снизу слева"
+  },
+  "UI_LXJM_place_right": {
+    "EN": "Bottom right",
+    "ES": "Abajo a la derecha",
+    "AR": "Abajo a la derecha",
+    "RU": "Снизу справа"
+  },
+  "UI_LXJM_place_now": {
+    "EN": "It is already there.",
+    "ES": "Ya está ahí.",
+    "AR": "Ya está ahí.",
+    "RU": "Он уже там."
+  },
+  "UI_LXJM_hud_entering": {
+    "EN": "Juan: getting out of the van",
+    "ES": "Juan: bajando de la van",
+    "AR": "Juan: bajando de la van",
+    "RU": "Хуан: выходят из фургона"
+  },
+  "UI_LXJM_hud_working": {
+    "EN": "Juan: killing zombies",
+    "ES": "Juan: matando zombis",
+    "AR": "Juan: matando zombis",
+    "RU": "Хуан: убивают зомби"
+  },
+  "UI_LXJM_hud_rooms": {
+    "EN": "Juan: checking the rooms",
+    "ES": "Juan: revisando los cuartos",
+    "AR": "Juan: revisando los cuartos",
+    "RU": "Хуан: осматривают комнаты"
+  },
+  "UI_LXJM_hud_done": {
+    "EN": "Juan: all clean",
+    "ES": "Juan: todo limpio",
+    "AR": "Juan: todo limpio",
+    "RU": "Хуан: всё чисто"
+  },
+  "UI_LXJM_hud_boarding": {
+    "EN": "Juan: back to the van",
+    "ES": "Juan: vuelven a la van",
+    "AR": "Juan: vuelven a la van",
+    "RU": "Хуан: идут к фургону"
+  },
+  "UI_LXJM_hud_fight": {
+    "EN": "Juan wants you dead",
+    "ES": "Juan te quiere matar",
+    "AR": "Juan te quiere matar",
+    "RU": "Хуан хочет вас убить"
+  },
+  "UI_LXJM_hud_standing": {
+    "EN": "Still standing: %1",
+    "ES": "Siguen en pie: %1",
+    "AR": "Siguen en pie: %1",
+    "RU": "Ещё на ногах: %1"
+  },
+  "UI_LXJM_hud_killed": {
+    "EN": "Killed: %1",
+    "ES": "Eliminados: %1",
+    "AR": "Eliminados: %1",
+    "RU": "Убито: %1"
+  },
+  "UI_LXJM_hud_left": {
+    "EN": "Left: %1",
+    "ES": "Quedan: %1",
+    "AR": "Quedan: %1",
+    "RU": "Осталось: %1"
+  },
+  "UI_LXJM_hud_coming": {
+    "EN": "Juan is on his way",
+    "ES": "Juan viene en camino",
+    "AR": "Juan viene en camino",
+    "RU": "Хуан едет"
+  },
+  "UI_LXJM_hud_tokens": {
+    "EN": "%1 tokens",
+    "ES": "%1 fichas",
+    "AR": "%1 fichas",
+    "RU": "%1 жет."
+  },
+  "UI_LXJM_hud_owe": {
+    "EN": "You owe Juan",
+    "ES": "Le debes a Juan",
+    "AR": "Le debés a Juan",
+    "RU": "Вы должны Хуану"
+  },
+  "UI_LXJM_hud_patience": {
+    "EN": "%1 tokens - %2 s",
+    "ES": "%1 fichas - %2 s",
+    "AR": "%1 fichas - %2 s",
+    "RU": "%1 жет. - %2 с"
+  },
+  "UI_LXJM_pay_total": {
+    "EN": "You give %1 of %2 tokens",
+    "ES": "Das %1 de %2 fichas",
+    "AR": "Das %1 de %2 fichas",
+    "RU": "Вы даёте %1 из %2 жет."
+  },
+  "UI_LXJM_pay_missing": {
+    "EN": "%1 tokens short",
+    "ES": "Faltan %1 fichas",
+    "AR": "Faltan %1 fichas",
+    "RU": "Не хватает %1 жет."
+  },
+  "UI_LXJM_pay_credit": {
+    "EN": "%1 tokens of credit for next time",
+    "ES": "Quedan %1 fichas a favor para la próxima",
+    "AR": "Quedan %1 fichas a favor para la próxima",
+    "RU": "%1 жет. останется на следующий раз"
+  },
+  "UI_LXJM_pay_even": {
+    "EN": "That covers it",
+    "ES": "Quedan a mano",
+    "AR": "Quedan a mano",
+    "RU": "Как раз хватает"
+  },
+  "UI_LXJM_pay_ok": {
+    "EN": "Pay",
+    "ES": "Pagar",
+    "AR": "Pagar",
+    "RU": "Платить"
+  },
+  "UI_LXJM_pay_auto": {
+    "EN": "Pick",
+    "ES": "Elegir",
+    "AR": "Elegir",
+    "RU": "Подобрать"
+  },
+  "UI_LXJM_pay_all": {
+    "EN": "All/none",
+    "ES": "Todo/nada",
+    "AR": "Todo/nada",
+    "RU": "Всё/нет"
+  },
+  "UI_LXJM_pay_close": {
+    "EN": "Close",
+    "ES": "Salir",
+    "AR": "Salir",
+    "RU": "Закрыть"
+  },
+  "UI_LXJM_greeting": {
+    "EN": "Juan of the Dead, we kill your loved ones. How can I help you?",
+    "ES": "Juan de los Muertos, matamos a sus seres queridos. ¿En qué le puedo servir?",
+    "AR": "Juan de los Muertos, matamos a sus seres queridos. ¿En qué le puedo servir?",
+    "RU": "Хуан из мёртвых, убиваем ваших близких. Чем могу помочь?"
+  },
+  "UI_LXJM_coming": {
+    "EN": "Got it, asere. We are leaving now, we stop at %1. %2 to go, about %3.",
+    "ES": "Oído, asere. Salimos para allá, paramos en %1. Faltan %2, unos %3.",
+    "AR": "Oído, asere. Salimos para allá, paramos en %1. Faltan %2, unos %3.",
+    "RU": "Понял, асере. Выезжаем, остановимся на %1. Осталось %2, примерно %3."
+  },
+  "UI_LXJM_coming_rate": {
+    "EN": "It is %1, and we take things, not promises.",
+    "ES": "Son %1, y se paga con cosas, no con promesas.",
+    "AR": "Son %1, y se paga con cosas, no con promesas.",
+    "RU": "Тариф: %1. Берём вещами, не обещаниями."
+  },
+  "UI_LXJM_too_far": {
+    "EN": "There is no street near there, my friend. The van cannot fly.",
+    "ES": "Por ahí no pasa ninguna calle, mi hermano. La van no vuela.",
+    "AR": "Por ahí no pasa ninguna calle, mi hermano. La van no vuela.",
+    "RU": "Там рядом нет улицы, брат. Фургон не летает."
+  },
+  "UI_LXJM_no_van": {
+    "EN": "I cannot find a way to get there. Try from another building.",
+    "ES": "No encuentro por dónde llegar. Prueba desde otro edificio.",
+    "AR": "No encuentro por dónde llegar. Prueba desde otro edificio.",
+    "RU": "Не нахожу дороги к вам. Попробуйте из другого здания."
+  },
+  "UI_LXJM_cancelled": {
+    "EN": "All right, we turn around. Call when they bite you.",
+    "ES": "Está bien, damos la vuelta. Llama cuando te muerdan.",
+    "AR": "Está bien, damos la vuelta. Llama cuando te muerdan.",
+    "RU": "Ладно, разворачиваемся. Звони, когда укусят."
+  },
+  "UI_LXJM_gave_up": {
+    "EN": "We went there and nobody was around. We are leaving.",
+    "ES": "Fuimos y no había nadie. Nos vamos.",
+    "AR": "Fuimos y no había nadie. Nos vamos.",
+    "RU": "Мы приехали, а там никого. Уезжаем."
+  },
+  "UI_LXJM_here": {
+    "EN": "We are here. Stay out of the line of fire and leave your relatives to us.",
+    "ES": "Llegamos. Quítate del medio y déjanos a los parientes a nosotros.",
+    "AR": "Llegamos. Quítate del medio y déjanos a los parientes a nosotros.",
+    "RU": "Мы на месте. Уйди с линии огня, родственников оставь нам."
+  },
+  "UI_LXJM_too_many": {
+    "EN": "There are still %1 and they keep coming. This is as far as we go.",
+    "ES": "Todavía quedan %1 y siguen llegando. Hasta aquí llegamos.",
+    "AR": "Todavía quedan %1 y siguen llegando. Hasta aquí llegamos.",
+    "RU": "Осталось ещё %1, и они всё идут. На этом всё."
+  },
+  "UI_LXJM_out_of_reach": {
+    "EN": "There are %1 we cannot get to. Those are not on the bill.",
+    "ES": "Quedaron %1 a los que no hay forma de llegar. Esos no van a la cuenta.",
+    "AR": "Quedaron %1 a los que no hay forma de llegar. Esos no van a la cuenta.",
+    "RU": "До %1 нам не добраться. Их в счёт не включаем."
+  },
+  "UI_LXJM_bill": {
+    "EN": "Building clean: %1 resting in peace. That is %2 tokens, asere.",
+    "ES": "Edificio limpio: %1 descansan en paz. Son %2 fichas, asere.",
+    "AR": "Edificio limpio: %1 descansan en paz. Son %2 fichas, asere.",
+    "RU": "Здание чисто: %1 покоятся с миром. С тебя %2 жет., асере."
+  },
+  "UI_LXJM_bill_one": {
+    "EN": "Building clean: %1 resting in peace. That is %2 tokens, asere.",
+    "ES": "Edificio limpio: %1 descansa en paz. Son %2 fichas, asere.",
+    "AR": "Edificio limpio: %1 descansa en paz. Son %2 fichas, asere.",
+    "RU": "Здание чисто: %1 покоится с миром. С тебя %2 жет., асере."
+  },
+  "UI_LXJM_on_the_house": {
+    "EN": "Building clean: %1 resting in peace. This one is on the house.",
+    "ES": "Edificio limpio: %1 en paz. Esta la invita la casa.",
+    "AR": "Edificio limpio: %1 en paz. Esta la invita la casa.",
+    "RU": "Здание чисто: %1 с миром. За счёт заведения."
+  },
+  "UI_LXJM_paid_credit": {
+    "EN": "Building clean: %1 resting in peace. Your credit covered it.",
+    "ES": "Edificio limpio: %1 en paz. Con lo que tenías a favor quedamos a mano.",
+    "AR": "Edificio limpio: %1 en paz. Con lo que tenías a favor quedamos a mano.",
+    "RU": "Здание чисто: %1 с миром. Хватило вашего остатка."
+  },
+  "UI_LXJM_paid": {
+    "EN": "Everything in order. A pleasure killing your people.",
+    "ES": "Todo en orden. Un placer matar a los suyos.",
+    "AR": "Todo en orden. Un placer matar a los suyos.",
+    "RU": "Всё в порядке. Приятно было убивать ваших."
+  },
+  "UI_LXJM_paid_extra": {
+    "EN": "You paid too much. I will keep it in mind for next time.",
+    "ES": "Pagaste de más. Te lo guardo para la próxima.",
+    "AR": "Pagaste de más. Te lo guardo para la próxima.",
+    "RU": "Вы переплатили. Учту в следующий раз."
+  },
+  "UI_LXJM_paid_part": {
+    "EN": "That is a start. You still owe %1 tokens.",
+    "ES": "Algo es algo. Todavía faltan %1 fichas.",
+    "AR": "Algo es algo. Todavía faltan %1 fichas.",
+    "RU": "Уже что-то. Ещё %1 жет."
+  },
+  "UI_LXJM_pay_up": {
+    "EN": "I am still waiting for my %1 tokens. You have %2 seconds.",
+    "ES": "Sigo esperando mis %1 fichas. Te quedan %2 segundos.",
+    "AR": "Sigo esperando mis %1 fichas. Te quedan %2 segundos.",
+    "RU": "Я всё ещё жду свои %1 жет. Осталось %2 секунд."
+  },
+  "UI_LXJM_pay_last": {
+    "EN": "Last chance, asere: %1 tokens in %2 seconds, or you are the next loved one.",
+    "ES": "Última vez, asere: %1 fichas en %2 segundos, o el próximo ser querido eres tú.",
+    "AR": "Última vez, asere: %1 fichas en %2 segundos, o el próximo ser querido eres tú.",
+    "RU": "Последний раз, асере: %1 жет. за %2 секунд, или следующим близким станешь ты."
+  },
+  "UI_LXJM_refused": {
+    "EN": "What did you say? Lázaro, he says he is not paying.",
+    "ES": "¿Cómo dijiste? Lázaro, dice que no paga.",
+    "AR": "¿Cómo dijiste? Lázaro, dice que no paga.",
+    "RU": "Что ты сказал? Ласаро, он говорит, что не заплатит."
+  },
+  "UI_LXJM_fight_debt": {
+    "EN": "Whoever does not pay, joins the dead. Get them!",
+    "ES": "El que no paga se va con los muertos. ¡Arriba de ellos!",
+    "AR": "El que no paga se va con los muertos. ¡Arriba de ellos!",
+    "RU": "Кто не платит, идёт к мёртвым. Взять их!"
+  },
+  "UI_LXJM_fight_ran": {
+    "EN": "They are running without paying! After them!",
+    "ES": "¡Se van sin pagar! ¡Atrás de ellos!",
+    "AR": "¡Se van sin pagar! ¡Atrás de ellos!",
+    "RU": "Убегают не заплатив! За ними!"
+  },
+  "UI_LXJM_fight_shot": {
+    "EN": "That is two. Now it is personal!",
+    "ES": "Ya van dos. ¡Ahora es personal!",
+    "AR": "Ya van dos. ¡Ahora es personal!",
+    "RU": "Это уже второй раз. Теперь это личное!"
+  },
+  "UI_LXJM_careful": {
+    "EN": "Hey, careful with that, we are on your side! Next time we shoot back.",
+    "ES": "¡Cuidado con eso, que estamos de tu lado! La próxima devolvemos el tiro.",
+    "AR": "¡Cuidado con eso, que estamos de tu lado! La próxima devolvemos el tiro.",
+    "RU": "Эй, осторожней, мы на вашей стороне! В следующий раз стреляем в ответ."
+  },
+  "UI_LXJM_juan_dead": {
+    "EN": "Juan is down. He had the keys to the van, and the trunk is open.",
+    "ES": "Cayó Juan. Tenía las llaves de la van, y el baúl quedó abierto.",
+    "AR": "Cayó Juan. Tenía las llaves de la van, y el baúl quedó abierto.",
+    "RU": "Хуан убит. У него были ключи от фургона, багажник открыт."
+  },
+  "UI_LXJM_juan_dead_locked": {
+    "EN": "Juan is down. The van stays locked, and the keys are nowhere to be found.",
+    "ES": "Cayó Juan. El baúl de la van quedó cerrado y las llaves no aparecen.",
+    "AR": "Cayó Juan. El baúl de la van quedó cerrado y las llaves no aparecen.",
+    "RU": "Хуан убит. Багажник фургона заперт, ключей нигде нет."
+  },
+  "UI_LXJM_all_dead": {
+    "EN": "None of Juan's people are left. The van stays where it is.",
+    "ES": "No quedó nadie de la gente de Juan. La van queda donde está.",
+    "AR": "No quedó nadie de la gente de Juan. La van queda donde está.",
+    "RU": "Из людей Хуана никого не осталось. Фургон остаётся на месте."
+  },
+  "UI_LXJM_walked_out": {
+    "EN": "You left us with the job done and nobody to pay. Do not call for a while.",
+    "ES": "Nos dejaste con el trabajo hecho y sin nadie que pague. No llames por un tiempo.",
+    "AR": "Nos dejaste con el trabajo hecho y sin nadie que pague. No llames por un tiempo.",
+    "RU": "Вы бросили нас, не заплатив. Какое-то время не звоните."
+  },
+  "UI_LXJM_bye": {
+    "EN": "Tell your friends: Juan of the Dead, at your service.",
+    "ES": "Recomiéndanos: Juan de los Muertos, para servirle.",
+    "AR": "Recomiéndanos: Juan de los Muertos, para servirle.",
+    "RU": "Расскажите друзьям: Хуан из мёртвых, к вашим услугам."
+  },
+  "UI_LXJM_chat_arrive_1": {
+    "EN": "Juan of the Dead has arrived!",
+    "ES": "¡Llegó Juan de los Muertos!",
+    "AR": "¡Llegó Juan de los Muertos!",
+    "RU": "Хуан из мёртвых прибыл!"
+  },
+  "UI_LXJM_chat_arrive_2": {
+    "EN": "Down, down, down!",
+    "ES": "¡Abajo, abajo, abajo!",
+    "AR": "¡Abajo, abajo, abajo!",
+    "RU": "Выходим, выходим!"
+  },
+  "UI_LXJM_chat_arrive_3": {
+    "EN": "Where are the relatives?",
+    "ES": "¿Dónde están los parientes?",
+    "AR": "¿Dónde están los parientes?",
+    "RU": "Где родственники?"
+  },
+  "UI_LXJM_chat_arrive_4": {
+    "EN": "Lázaro, leave the harpoon in the van.",
+    "ES": "Lázaro, deja el arpón en la van.",
+    "AR": "Lázaro, deja el arpón en la van.",
+    "RU": "Ласаро, оставь гарпун в фургоне."
+  },
+  "UI_LXJM_chat_clean_1": {
+    "EN": "Aim for the head, asere!",
+    "ES": "¡A la cabeza, asere!",
+    "AR": "¡A la cabeza, asere!",
+    "RU": "В голову, асере!"
+  },
+  "UI_LXJM_chat_clean_2": {
+    "EN": "More of them over there!",
+    "ES": "¡Por ahí hay más!",
+    "AR": "¡Por ahí hay más!",
+    "RU": "Там ещё есть!"
+  },
+  "UI_LXJM_chat_clean_3": {
+    "EN": "Primo, do not look at the blood.",
+    "ES": "Primo, no mires la sangre.",
+    "AR": "Primo, no mires la sangre.",
+    "RU": "Примо, не смотри на кровь."
+  },
+  "UI_LXJM_chat_clean_4": {
+    "EN": "Cover me, Vladi!",
+    "ES": "¡Cúbreme, Vladi!",
+    "AR": "¡Cúbreme, Vladi!",
+    "RU": "Прикрой, Влади!"
+  },
+  "UI_LXJM_chat_clean_5": {
+    "EN": "I have seen worse in the Special Period.",
+    "ES": "En el Período Especial vi cosas peores.",
+    "AR": "En el Período Especial vi cosas peores.",
+    "RU": "В Особый период бывало и хуже."
+  },
+  "UI_LXJM_chat_clean_6": {
+    "EN": "Nobody runs, nobody dies.",
+    "ES": "Nadie corre, nadie se muere.",
+    "AR": "Nadie corre, nadie se muere.",
+    "RU": "Никто не бежит, никто не умирает."
+  },
+  "UI_LXJM_chat_kill_1": {
+    "EN": "Rest in peace, grandma.",
+    "ES": "Descansa en paz, abuela.",
+    "AR": "Descansa en paz, abuela.",
+    "RU": "Покойся с миром, бабуля."
+  },
+  "UI_LXJM_chat_kill_2": {
+    "EN": "One less.",
+    "ES": "Uno menos.",
+    "AR": "Uno menos.",
+    "RU": "Одним меньше."
+  },
+  "UI_LXJM_chat_kill_3": {
+    "EN": "My condolences.",
+    "ES": "Mi sentido pésame.",
+    "AR": "Mi sentido pésame.",
+    "RU": "Мои соболезнования."
+  },
+  "UI_LXJM_chat_kill_4": {
+    "EN": "That one is on the bill.",
+    "ES": "Ese va a la cuenta.",
+    "AR": "Ese va a la cuenta.",
+    "RU": "Этот идёт в счёт."
+  },
+  "UI_LXJM_chat_kill_5": {
+    "EN": "Nothing personal, neighbor.",
+    "ES": "Nada personal, vecino.",
+    "AR": "Nada personal, vecino.",
+    "RU": "Ничего личного, сосед."
+  },
+  "UI_LXJM_chat_room_1": {
+    "EN": "Clear in here.",
+    "ES": "Aquí, limpio.",
+    "AR": "Aquí, limpio.",
+    "RU": "Здесь чисто."
+  },
+  "UI_LXJM_chat_room_2": {
+    "EN": "Nobody under the bed.",
+    "ES": "Debajo de la cama, nadie.",
+    "AR": "Debajo de la cama, nadie.",
+    "RU": "Под кроватью никого."
+  },
+  "UI_LXJM_chat_room_3": {
+    "EN": "Any rum in this house?",
+    "ES": "¿No habrá ron en esta casa?",
+    "AR": "¿No habrá ron en esta casa?",
+    "RU": "А рома в этом доме нет?"
+  },
+  "UI_LXJM_chat_done_1": {
+    "EN": "Who is paying here?",
+    "ES": "¿Quién paga aquí?",
+    "AR": "¿Quién paga aquí?",
+    "RU": "Кто здесь платит?"
+  },
+  "UI_LXJM_chat_done_2": {
+    "EN": "All clean. Now, the money part.",
+    "ES": "Todo limpio. Ahora, la parte triste.",
+    "AR": "Todo limpio. Ahora, la parte triste.",
+    "RU": "Всё чисто. Теперь о грустном."
+  },
+  "UI_LXJM_chat_done_3": {
+    "EN": "The dead are quiet. Your turn.",
+    "ES": "Los muertos, tranquilos. Ahora te toca a ti.",
+    "AR": "Los muertos, tranquilos. Ahora te toca a ti.",
+    "RU": "Мёртвые спокойны. Теперь ваша очередь."
+  },
+  "UI_LXJM_chat_fight_1": {
+    "EN": "Nobody cheats Juan!",
+    "ES": "¡A Juan no lo estafa nadie!",
+    "AR": "¡A Juan no lo estafa nadie!",
+    "RU": "Хуана никто не обманет!"
+  },
+  "UI_LXJM_chat_fight_2": {
+    "EN": "You will pay one way or another!",
+    "ES": "¡Vas a pagar de una forma u otra!",
+    "AR": "¡Vas a pagar de una forma u otra!",
+    "RU": "Так или иначе заплатишь!"
+  },
+  "UI_LXJM_chat_fight_3": {
+    "EN": "Look for the head, same as always!",
+    "ES": "¡A la cabeza, como siempre!",
+    "AR": "¡A la cabeza, como siempre!",
+    "RU": "В голову, как обычно!"
+  },
+  "UI_LXJM_chat_fight_4": {
+    "EN": "And we worked so nicely!",
+    "ES": "¡Con lo bien que trabajamos!",
+    "AR": "¡Con lo bien que trabajamos!",
+    "RU": "А ведь так хорошо работали!"
+  },
+  "UI_LXJM_chat_sorry_1": {
+    "EN": "I am alive, man!",
+    "ES": "¡Que yo estoy vivo, compadre!",
+    "AR": "¡Que yo estoy vivo, compadre!",
+    "RU": "Я живой, приятель!"
+  },
+  "UI_LXJM_chat_sorry_2": {
+    "EN": "Watch where you aim!",
+    "ES": "¡Mira para dónde apuntas!",
+    "AR": "¡Mira para dónde apuntas!",
+    "RU": "Смотри, куда целишься!"
+  },
+  "UI_LXJM_chat_bye_1": {
+    "EN": "A pleasure.",
+    "ES": "Un placer.",
+    "AR": "Un placer.",
+    "RU": "Было приятно."
+  },
+  "UI_LXJM_chat_bye_2": {
+    "EN": "See you at the next funeral.",
+    "ES": "Nos vemos en el próximo velorio.",
+    "AR": "Nos vemos en el próximo velorio.",
+    "RU": "Увидимся на следующих поминках."
+  },
+  "UI_LXJM_chat_bye_3": {
+    "EN": "Mount up, we are leaving!",
+    "ES": "¡Arriba, que nos vamos!",
+    "AR": "¡Arriba, que nos vamos!",
+    "RU": "По местам, уезжаем!"
+  },
+  "UI_LXJM_opt_price": {
+    "EN": "Price level",
+    "ES": "Nivel de precio",
+    "AR": "Nivel de precio",
+    "RU": "Уровень цен"
+  },
+  "UI_LXJM_opt_price_tip": {
+    "EN": "100 is the normal bill; at 0 it is on the house.",
+    "ES": "100 es la cuenta normal; en 0 invita la casa.",
+    "AR": "100 es la cuenta normal; en 0 invita la casa.",
+    "RU": "100 - обычный счёт; при 0 бесплатно."
+  },
+  "UI_LXJM_opt_patience": {
+    "EN": "Juan's patience (s)",
+    "ES": "Paciencia de Juan (s)",
+    "AR": "Paciencia de Juan (s)",
+    "RU": "Терпение Хуана (с)"
+  },
+  "UI_LXJM_opt_patience_tip": {
+    "EN": "How long he waits to be paid before they try to kill you.",
+    "ES": "Cuánto espera que le paguen antes de que intenten matarte.",
+    "AR": "Cuánto espera que le paguen antes de que intenten matarte.",
+    "RU": "Сколько он ждёт оплаты, прежде чем вас попытаются убить."
+  },
+  "UI_LXJM_opt_each": {
+    "EN": "One crew per player",
+    "ES": "Una cuadrilla por jugador",
+    "AR": "Una cuadrilla por jugador",
+    "RU": "Своя бригада у каждого игрока"
+  },
+  "UI_LXJM_opt_each_tip": {
+    "EN": "Each player can have a job going in a different building. Off, there is one crew for everybody. More people on screen also means more work for the PC.",
+    "ES": "Cada jugador puede tener un trabajo en marcha, en edificios distintos. Apagado, hay una sola cuadrilla para todos. Más gente en pantalla también le cuesta más a la PC.",
+    "AR": "Cada jugador puede tener un trabajo en marcha, en edificios distintos. Apagado, hay una sola cuadrilla para todos. Más gente en pantalla también le cuesta más a la PC.",
+    "RU": "Каждый игрок может заказать работу в своём здании. Если выключено, бригада одна на всех. Больше людей на экране - больше нагрузка на ПК."
+  },
+  "UI_LXJM_opt_street": {
+    "EN": "Clean the street too (tiles)",
+    "ES": "Limpiar también la calle (tiles)",
+    "AR": "Limpiar también la calle (tiles)",
+    "RU": "Чистить и улицу (клетки)"
+  },
+  "UI_LXJM_opt_street_tip": {
+    "EN": "How far around the building they also kill zombies, and charge for them. At 0, only the building. Neighboring buildings are never included.",
+    "ES": "Hasta cuántos tiles alrededor del edificio también matan zombis, y los cobran. En 0, solo el edificio. Los edificios vecinos no entran.",
+    "AR": "Hasta cuántos tiles alrededor del edificio también matan zombis, y los cobran. En 0, solo el edificio. Los edificios vecinos no entran.",
+    "RU": "На сколько клеток вокруг здания они тоже убивают зомби и берут за это плату. При 0 только здание. Соседние здания не входят."
+  },
+  "UI_LXJM_opt_minutes": {
+    "EN": "Longest job (minutes)",
+    "ES": "Tiempo máximo de trabajo (min)",
+    "AR": "Tiempo máximo de trabajo (min)",
+    "RU": "Предел работы (мин)"
+  },
+  "UI_LXJM_opt_minutes_tip": {
+    "EN": "If zombies keep coming, they charge for what they did and leave. At 0, they stay until it is clean.",
+    "ES": "Si siguen llegando zombis, cobran lo hecho y se van. En 0, se quedan hasta terminar.",
+    "AR": "Si siguen llegando zombis, cobran lo hecho y se van. En 0, se quedan hasta terminar.",
+    "RU": "Если зомби всё идут, они берут плату за сделанное и уезжают. При 0 остаются до конца."
+  },
+  "UI_LXJM_opt_snipe": {
+    "EN": "Shoot the ones they cannot reach",
+    "ES": "Tirar de lejos a los que no alcanzan",
+    "AR": "Tirar de lejos a los que no alcanzan",
+    "RU": "Стрелять по недоступным"
+  },
+  "UI_LXJM_opt_snipe_tip": {
+    "EN": "When none of them can get to a zombie, they shoot it from a distance. Off, they leave it there and do not charge for it.",
+    "ES": "Cuando ninguno puede llegar a un zombi, le tiran de lejos. Apagado, lo dejan ahí y no lo cobran.",
+    "AR": "Cuando ninguno puede llegar a un zombi, le tiran de lejos. Apagado, lo dejan ahí y no lo cobran.",
+    "RU": "Если до зомби никто не может дойти, в него стреляют издали. Если выключено, его оставляют и не берут плату."
+  },
+  "UI_LXJM_opt_ban": {
+    "EN": "Hours without service after a fight",
+    "ES": "Horas sin atender tras una pelea",
+    "AR": "Horas sin atender tras una pelea",
+    "RU": "Часов без услуг после ссоры"
+  },
+  "UI_LXJM_opt_ban_tip": {
+    "EN": "Game hours. At 0, Juan takes your call as soon as the fight is over.",
+    "ES": "Horas de juego. En 0, Juan atiende apenas termina la pelea.",
+    "AR": "Horas de juego. En 0, Juan atiende apenas termina la pelea.",
+    "RU": "Игровые часы. При 0 Хуан ответит сразу после драки."
+  },
+  "UI_LXJM_opt_loot": {
+    "EN": "You keep the van if you kill them",
+    "ES": "Se quedan con la van si los matan",
+    "AR": "Se quedan con la van si los matan",
+    "RU": "Фургон ваш, если вы их убили"
+  },
+  "UI_LXJM_opt_loot_tip": {
+    "EN": "Juan has the keys on him and the trunk opens. Off, the trunk stays locked and there are no keys.",
+    "ES": "Juan lleva las llaves encima y el baúl queda abierto. Apagado, el baúl queda cerrado y no hay llaves.",
+    "AR": "Juan lleva las llaves encima y el baúl queda abierto. Apagado, el baúl queda cerrado y no hay llaves.",
+    "RU": "Ключи у Хуана, багажник открывается. Если выключено, багажник заперт, ключей нет."
+  },
+  "UI_LXJM_opt_hud": {
+    "EN": "Counter on screen",
+    "ES": "Marcador en pantalla",
+    "AR": "Marcador en pantalla",
+    "RU": "Счётчик на экране"
+  },
+  "UI_LXJM_opt_hud_tip": {
+    "EN": "A small panel with what they are doing, how many zombies they killed and what you owe. Each player can move or hide it from the wheel.",
+    "ES": "Un panel chico que dice en qué están, cuántos zombis eliminaron y cuánto debes. Cada jugador lo puede mover u ocultar desde el menú circular.",
+    "AR": "Un panel chico que dice en qué están, cuántos zombis eliminaron y cuánto debés. Cada jugador lo puede mover u ocultar desde el menú circular.",
+    "RU": "Небольшая панель: чем они заняты, сколько зомби убито и сколько вы должны. Каждый игрок может передвинуть или скрыть её в круговом меню."
+  },
+  "UI_LXJM_opt_chat": {
+    "EN": "What they shout",
+    "ES": "Lo que gritan",
+    "AR": "Lo que gritan",
+    "RU": "Реплики"
+  },
+  "UI_LXJM_opt_chat_tip": {
+    "EN": "Text above their heads while they work.",
+    "ES": "Texto arriba de sus cabezas mientras trabajan.",
+    "AR": "Texto arriba de sus cabezas mientras trabajan.",
+    "RU": "Текст над головами во время работы."
+  },
+  "UI_LXJM_opt_key": {
+    "EN": "Open the wheel",
+    "ES": "Abrir el menú circular",
+    "AR": "Abrir el menú circular",
+    "RU": "Открыть круговое меню"
+  },
+  "UI_LXJM_opt_key_tip": {
+    "EN": "Keyboard only. With a gamepad, open it from the emote wheel.",
+    "ES": "Solo teclado. Con mando, se abre desde el menú circular de gestos.",
+    "AR": "Solo teclado. Con mando, se abre desde el menú circular de gestos.",
+    "RU": "Только клавиатура. С геймпадом открывается из меню эмоций."
+  }
+}
