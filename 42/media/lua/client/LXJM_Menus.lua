@@ -180,8 +180,10 @@ function ISVehicleMenu.showRadialMenu(player, ...)
     if menu and menu:isReallyVisible() then menu:addSlice(TITLE, face(), Wheel.open, player) end
 end
 
+LXTD.Keys.add("juan", text("name"), LXJM.cfg)
+
 Events.OnKeyPressed.Add(function(key)
-    if key == 0 or key ~= LXJM.cfg.key or not Jobs.ready or getGameSpeed() == 0 then return end
+    if not Jobs.ready or getGameSpeed() == 0 or not LXTD.Keys.pressed("juan", key) then return end
     local player = getSpecificPlayer(0)
     if not player or player:isDead() then return end
     if Wheel.visible(player) then wheels[0]:undisplay() else Wheel.open(player) end

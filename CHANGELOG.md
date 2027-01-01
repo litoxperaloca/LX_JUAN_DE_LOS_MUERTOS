@@ -2,6 +2,18 @@
 
 All notable changes to **LX Juan de los Muertos**.
 
+## v0.2.1
+
+Needs LX Taxi Driver 0.3.1. Tested only outside the game.
+
+### Fixed
+
+- The crew no longer hunts companions from other mods that use a zombie body: Stay With Me, Girlfriend Mod, Theodore and the rest of Family Core, and A-Life. They don't count as zombies left or on the bill either.
+- Zombies killed by your companions, or by other Bandits people, are no longer billed.
+- F8 no longer clashes. If another mod already uses it (Stay With Me, PZPlus), the wheel moves to a free key and a message tells you which one. A key you chose yourself is never changed.
+- A zombie finished off from afar by two of them at once was billed twice.
+- Juan does not come to the Extraction Mode hideout: that mod already keeps it free of zombies and would remove his crew.
+
 ## v0.2.0
 
 Tested only outside the game.

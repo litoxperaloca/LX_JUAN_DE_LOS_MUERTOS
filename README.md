@@ -9,7 +9,7 @@
 
 **English** · [Español](README.es.md) · [Русский](README.ru.md)
 
-`Project Zomboid B42.23+` · `v0.2.0` · `CC0` · [What's new](CHANGELOG.md)
+`Project Zomboid B42.23+` · `v0.2.1` · `CC0` · [What's new](CHANGELOG.md)
 
 </div>
 
@@ -49,7 +49,7 @@ Everything can be done with a gamepad, with the mouse or with the keyboard plus 
 
 | | Gamepad | Keyboard and mouse |
 |---|---|---|
-| Radial menu | Emote wheel (D-pad down), right stick and A, B goes back | F8 or the emote wheel, click, right-click goes back |
+| Radial menu | Emote wheel (D-pad down), right stick and A, B goes back | F8 (or a free key, if another mod uses it) or the emote wheel, click, right-click goes back |
 | Payment | D-pad, A one more, X all or nothing, LB pick for me, Y pay, B leave | Click one more, right-click one less, buttons below; or arrows, Enter to pay, Escape to leave |
 
 <h3><img src=".github/img/t-instalar.en.svg" alt="Installing" width="100%"></h3>
@@ -57,7 +57,7 @@ Everything can be done with a gamepad, with the mouse or with the keyboard plus 
 **Needs:** [LX Taxi Driver](https://github.com/litoxperaloca/LX_TaxiDriver), [ZombieBuddy](https://steamcommunity.com/sharedfiles/filedetails/?id=3619862853), [Bandits 2](https://steamcommunity.com/sharedfiles/filedetails/?id=3268487204).<br>
 **Optional:** [Guns of Marz](https://steamcommunity.com/sharedfiles/filedetails/?id=3722134990).
 
-1. **Get both ZIPs.** Neither this mod nor LX Taxi Driver is on Steam yet: download [this one](https://github.com/litoxperaloca/LX_JUAN_DE_LOS_MUERTOS/archive/refs/heads/main.zip) and [LX Taxi Driver](https://github.com/litoxperaloca/LX_TaxiDriver/archive/refs/heads/main.zip) 0.3.0 or newer, and copy them to your mods, as explained below. On Steam, subscribe to [ZombieBuddy](https://steamcommunity.com/sharedfiles/filedetails/?id=3619862853) and [Bandits 2](https://steamcommunity.com/sharedfiles/filedetails/?id=3268487204).
+1. **Get both ZIPs.** Neither this mod nor LX Taxi Driver is on Steam yet: download [this one](https://github.com/litoxperaloca/LX_JUAN_DE_LOS_MUERTOS/archive/refs/heads/main.zip) and [LX Taxi Driver](https://github.com/litoxperaloca/LX_TaxiDriver/archive/refs/heads/main.zip) 0.3.1 or newer, and copy them to your mods, as explained below. On Steam, subscribe to [ZombieBuddy](https://steamcommunity.com/sharedfiles/filedetails/?id=3619862853) and [Bandits 2](https://steamcommunity.com/sharedfiles/filedetails/?id=3268487204).
 2. **Put LX below.** Under **Mods** in the main menu, enable them all and keep this one after LX Taxi Driver, ZombieBuddy and Bandits 2. `mod.info` already declares it. Enabling it once covers every player. Saves keep their own list: change it there too.
 3. **Say yes to ZombieBuddy.** The first time, it asks whether it can load the Java part of LX Taxi Driver. Without it, the van cannot drive.
 

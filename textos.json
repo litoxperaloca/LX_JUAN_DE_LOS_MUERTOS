@@ -77,6 +77,11 @@
     "AR": "Tenés que llamar desde adentro del edificio que querés limpiar.",
     "RU": "Звонить нужно изнутри здания, которое надо зачистить."
   },
+  "UI_LXJM_refuge": {
+    "EN": "No need in the hideout: Extraction Mode already keeps it free of zombies.",
+    "ES": "En el refugio no hace falta: Extraction Mode ya lo mantiene sin zombis.",
+    "RU": "В убежище это не нужно: Extraction Mode и так держит его без зомби."
+  },
   "UI_LXJM_radio_none": {
     "EN": "You need a walkie-talkie or radio.",
     "ES": "Necesitas un walkie o una radio.",
@@ -828,9 +833,9 @@
     "RU": "Открыть круговое меню"
   },
   "UI_LXJM_opt_key_tip": {
-    "EN": "Keyboard only. With a gamepad, open it from the emote wheel.",
-    "ES": "Solo teclado. Con mando, se abre desde el menú circular de gestos.",
-    "AR": "Solo teclado. Con mando, se abre desde el menú circular de gestos.",
-    "RU": "Только клавиатура. С геймпадом открывается из меню эмоций."
+    "EN": "Keyboard only. With a gamepad, open it from the emote wheel. If another mod already uses this key, the wheel takes a free one and tells you.",
+    "ES": "Solo teclado. Con mando, se abre desde el menú circular de gestos. Si otro mod ya usa esta tecla, el menú pasa a una libre y te avisa.",
+    "AR": "Solo teclado. Con mando, se abre desde el menú circular de gestos. Si otro mod ya usa esta tecla, el menú pasa a una libre y te avisa.",
+    "RU": "Только клавиатура. С геймпадом открывается из меню эмоций. Если клавишу уже занял другой мод, меню перейдёт на свободную и сообщит об этом."
   }
 }
