@@ -9,7 +9,7 @@
 
 **English** · [Español](README.es.md) · [Русский](README.ru.md)
 
-`Project Zomboid B42.23+` · `v0.2.1` · `CC0` · [What's new](CHANGELOG.md)
+`Project Zomboid B42.23+` · `v0.2.2` · `CC0` · [What's new](CHANGELOG.md)
 
 </div>
 

@@ -2,6 +2,14 @@
 
 All notable changes to **LX Juan de los Muertos**.
 
+## v0.2.2
+
+One warning gone from `console.txt`. Nothing changes in the game.
+
+### Fixed
+
+- The mod asked for the game's walking action by a file name that does not exist.
+
 ## v0.2.1
 
 Needs LX Taxi Driver 0.3.1. Tested only outside the game.

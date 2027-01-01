@@ -12,7 +12,7 @@ if not LXJM then return end
 require "LXJM_Jobs"
 require "LXJM_Pay"
 require "LXJM_Hud"
-require "TimedActions/ISWalkToTimedAction"
+require "TimedActions/WalkToTimedAction"
 
 local Actions, Wheel, Menus = {}, LXTD.Wheel:derive("LXJM_Wheel"), {}
 LXJM.Actions, LXJM.Wheel, LXJM.Menus = Actions, Wheel, Menus
