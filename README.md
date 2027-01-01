@@ -1,20 +1,34 @@
+<p align="center"><a href="https://github.com/litoxperaloca/LX_JUAN_DE_LOS_MUERTOS"><img src=".github/img/portada.en.jpg" alt="Juan de los Muertos. We kill your loved ones. How may I help you?" width="100%"></a></p>
+
+<p align="center">
+  <a href="https://github.com/litoxperaloca/LX_JUAN_DE_LOS_MUERTOS/archive/refs/heads/main.zip"><img src=".github/img/b-zip.en.svg" alt="Download ZIP"></a>
+  <a href="#mods"><img src=".github/img/b-todos.en.svg" alt="All LX mods"></a>
+</p>
+
+<div align="center">
+
+**English** · [Español](README.es.md) · [Русский](README.ru.md)
+
+`Project Zomboid B42.23+` · `v0.2.0` · `CC0` · [What's new](CHANGELOG.md)
+
+</div>
+
 # LX Juan de los Muertos
 
-![LX Juan de los Muertos](42/poster.png)
+Call Juan on a radio **from inside a building**. A van pulls up, four Cubans with AK-47s get out, go in and kill every zombie in there. Then they charge you in items. If you don't pay, they try to kill you.
 
-`Project Zomboid B42.23+` · `v0.2.0` · `CC0`
+<table>
+  <tr>
+    <td width="33%" valign="top">Call Juan on a radio from inside a building.</td>
+    <td width="33%" valign="top">A van brings four Cubans with AK-47s, and they clear it all.</td>
+    <td width="33%" valign="top">They charge you in items. If you don’t pay, they come for you.</td>
+  </tr>
+</table>
 
-[English](#english) · [Español](#español)
+> [!NOTE]
+> **Early version.** Tested only outside the game.
 
----
-
-## English
-
-*Juan of the Dead, we kill your loved ones. How may I help you?* A tribute to the 2011 Cuban zombie film.
-
-Call Juan on any radio **from inside a building**. A van drives to your street, four Cubans with AK-47s get out, go in and kill every zombie in that building. Then Juan walks up to you and charges you in items. If you don't pay, they try to kill you.
-
-### How to use it
+<h3><img src=".github/img/t-hace.en.svg" alt="How to use it" width="100%"></h3>
 
 1. Be inside the building you want cleaned, with a walkie-talkie or radio that is turned on. Any radio that works for LX Taxi Driver works here, including the ones standing in the world.
 2. Pick **Call Juan** in the radial menu (emote wheel, or **F8**) or by right-clicking the radio. He tells you the street, the time and his rate.
@@ -29,17 +43,37 @@ You can pay in parts, and the other players can chip in. Juan waits 90 seconds, 
 
 One stray bullet is forgiven. The second one is not.
 
-### Good to know
+<h3><img src=".github/img/t-mando.en.svg" alt="Controls" width="100%"></h3>
 
-- The four have aiming, reloading and reflexes at 10. The AK-47 comes from Guns of Marz; without that mod they carry the game's M16.
-- There is one crew for everybody on the screen. An option gives each player their own, in different buildings.
-- A small panel shows what they are doing, how many zombies they killed and how many are left. The dots are the four of them: green on foot, grey in the van, red if they fell. Move it or hide it from the radial menu.
-- If they can't reach a zombie in 15 seconds, another one tries, then one of them gets in out of sight, and in the end they shoot it from a distance, unless you turn that off.
-- They stay seven minutes at most, which you can change. If zombies keep coming, they charge for what they did and leave.
-- A job in progress is saved with the game.
-- The game never draws people inside vehicles, so you see them once they get out.
+Everything can be done with a gamepad, with the mouse or with the keyboard plus mouse, for one to four players on one screen.
 
-### Options
+| | Gamepad | Keyboard and mouse |
+|---|---|---|
+| Radial menu | Emote wheel (D-pad down), right stick and A, B goes back | F8 or the emote wheel, click, right-click goes back |
+| Payment | D-pad, A one more, X all or nothing, LB pick for me, Y pay, B leave | Click one more, right-click one less, buttons below; or arrows, Enter to pay, Escape to leave |
+
+<h3><img src=".github/img/t-instalar.en.svg" alt="Installing" width="100%"></h3>
+
+**Needs:** [LX Taxi Driver](https://github.com/litoxperaloca/LX_TaxiDriver), [ZombieBuddy](https://steamcommunity.com/sharedfiles/filedetails/?id=3619862853), [Bandits 2](https://steamcommunity.com/sharedfiles/filedetails/?id=3268487204).<br>
+**Optional:** [Guns of Marz](https://steamcommunity.com/sharedfiles/filedetails/?id=3722134990).
+
+1. **Get both ZIPs.** Neither this mod nor LX Taxi Driver is on Steam yet: download [this one](https://github.com/litoxperaloca/LX_JUAN_DE_LOS_MUERTOS/archive/refs/heads/main.zip) and [LX Taxi Driver](https://github.com/litoxperaloca/LX_TaxiDriver/archive/refs/heads/main.zip) 0.3.0 or newer, and copy them to your mods, as explained below. On Steam, subscribe to [ZombieBuddy](https://steamcommunity.com/sharedfiles/filedetails/?id=3619862853) and [Bandits 2](https://steamcommunity.com/sharedfiles/filedetails/?id=3268487204).
+2. **Put LX below.** Under **Mods** in the main menu, enable them all and keep this one after LX Taxi Driver, ZombieBuddy and Bandits 2. `mod.info` already declares it. Enabling it once covers every player. Saves keep their own list: change it there too.
+3. **Say yes to ZombieBuddy.** The first time, it asks whether it can load the Java part of LX Taxi Driver. Without it, the van cannot drive.
+
+<details>
+<summary><b>Installing by hand</b></summary>
+
+1. Download [the ZIP](https://github.com/litoxperaloca/LX_JUAN_DE_LOS_MUERTOS/archive/refs/heads/main.zip) and unzip it.
+2. Rename the folder `LX_JUAN_DE_LOS_MUERTOS-main` to `LX_JUAN_DE_LOS_MUERTOS` and copy it into your mods folder:
+   - Windows: `C:\Users\<you>\Zomboid\mods\`
+   - Linux: `~/Zomboid/mods/`
+   - macOS: `~/Library/Application Support/Zomboid/mods/`
+3. The result must be `...\Zomboid\mods\LX_JUAN_DE_LOS_MUERTOS\42\mod.info`. Start the game, open **Mods** and enable it.
+
+</details>
+
+<h3><img src=".github/img/t-opciones.en.svg" alt="Options" width="100%"></h3>
 
 Options → MODS → Juan de los Muertos:
 
@@ -52,88 +86,93 @@ Options → MODS → Juan de los Muertos:
 - Whether you keep the van if you kill them
 - The panel, what they shout, and the key
 
-### Controls
+### Notes
 
-Everything can be done with a gamepad, with the mouse or with the keyboard plus mouse, for one to four players on one screen.
+- The four have aiming, reloading and reflexes at 10. The AK-47 comes from Guns of Marz; without that mod they carry the game's M16.
+- There is one crew for everybody on the screen. An option gives each player their own, in different buildings.
+- A small panel shows what they are doing, how many zombies they killed and how many are left. The dots are the four of them: green on foot, grey in the van, red if they fell. Move it or hide it from the radial menu.
+- If they can't reach a zombie in 15 seconds, another one tries, then one of them gets in out of sight, and in the end they shoot it from a distance, unless you turn that off.
+- They stay seven minutes at most, which you can change. If zombies keep coming, they charge for what they did and leave.
+- A job in progress is saved with the game.
+- The game never draws people inside vehicles, so you see them once they get out.
+- It is for single-player and split-screen, not for online servers.
 
-| | Gamepad | Keyboard and mouse |
-|---|---|---|
-| Radial menu | Emote wheel (D-pad down), right stick and A, B goes back | F8 or the emote wheel, click, right-click goes back |
-| Payment | D-pad, A one more, X all or nothing, LB pick for me, Y pay, B leave | Click one more, right-click one less, buttons below; or arrows, Enter to pay, Escape to leave |
+<a name="mods"></a>
 
-### Requirements
+<h3><img src=".github/img/t-suite.en.svg" alt="More mods for two" width="100%"></h3>
 
-- LX Taxi Driver 0.3.0 or newer, which needs ZombieBuddy
-- [Bandits 2](https://steamcommunity.com/sharedfiles/filedetails/?id=3268487204)
-- Guns of Marz, optional, for the AK-47
+**Mods ask for “the player”. Player 1 always answers.** Split-screen is the mode that carries the most bugs in stable B42, and the mods worth playing with are built for singleplayer or online. On a gamepad it is worse: the new aiming will not even let you shoot a zombie on the ground. The LX mods close that gap. Almost all of them stand alone (this one needs LX Taxi Driver): install only what you need.
 
-Single-player and split-screen. Not for online servers.
+<p align="center">
+<a href="https://github.com/litoxperaloca/LX_SplitAim"><img src=".github/img/m-split-aim.jpg" alt="Split Aim. Hit the one crawling at your feet again." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_BanditsSplit"><img src=".github/img/m-bandits-split.jpg" alt="Bandits Split. Bandits finally know there are two of you." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_Extraction_mode_Splitscreen_gamepad"><img src=".github/img/m-extraction.jpg" alt="Extraction Mode. Two go in. Two come out." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_TaxiDriver"><img src=".github/img/m-taxi-driver.jpg" alt="Taxi Driver. Call a cab in the middle of the apocalypse." width="15%"></a>
+<img src=".github/img/m-juan-de-los-muertos-aca.jpg" alt="Juan de los Muertos. We kill your loved ones. How may I help you?" width="15%">
+<a href="https://github.com/litoxperaloca/LX_ALifeSplit"><img src=".github/img/m-a-life-split.jpg" alt="A-Life Split. NPCs see both of you. And act on it." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_CoopFixes"><img src=".github/img/m-coop-fixes.jpg" alt="Co-op Fixes. The one to install first." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_HeliPackSplit"><img src=".github/img/m-heli-pack.jpg" alt="Heli Pack Split. Player 2 gets to fly too." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_JOYRIDE"><img src=".github/img/m-joyride.jpg" alt="Joyride Split. One drives. The other shoots from the roof." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_CONTEXTMENU_BUILDING"><img src=".github/img/m-quick-build.jpg" alt="Quick Build. Build without opening the giant window." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_WELCOME_PACKAGE"><img src=".github/img/m-starter-kit.jpg" alt="Starter Kit. Shotgun, machete and backpack from minute one." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_SKILLS_IMPROVE"><img src=".github/img/m-skills-boost.jpg" alt="Skills Boost. Start fighting, not grinding." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_NextGenNPCSplit"><img src=".github/img/m-nextgen-npc.jpg" alt="NextGen NPC Split. Amy cooks for both of you." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_ReviveFriend"><img src=".github/img/m-revive-friend.jpg" alt="Revive Friend Split. One button to get your friend back up." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_YoTeLlevo"><img src=".github/img/m-yo-te-llevo.jpg" alt="Yo Te Llevo Split. Leg wound? Get on my shoulder." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_LAST_HOSPITAL"><img src=".github/img/m-last-hospital.jpg" alt="Last Hospital Split. One story, told to both of you." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_TheodoreSplit"><img src=".github/img/m-theodore.jpg" alt="Theodore Split. Your son finally sees both of you." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_NPCBasesSplit"><img src=".github/img/m-npc-bases.jpg" alt="NPC Bases Split. The map keeps filling up as you travel." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_HydeCoSplit"><img src=".github/img/m-underground.jpg" alt="Knox Underground Split. Go down together. One mask each." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_TEXTURE_OPTIMIZER"><img src=".github/img/m-texture-optimizer.jpg" alt="Texture Optimizer. A car shows up and the screen doesn’t freeze." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_GunworksSplit"><img src=".github/img/m-gunworks.jpg" alt="Gunworks Split. The grenade lands where you aim." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_LifestyleSplit"><img src=".github/img/m-lifestyle.jpg" alt="Lifestyle Split. Dance together. The world already ended." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_RasBodySplit"><img src=".github/img/m-ras-body.jpg" alt="ra’s Body Split. Player 2 comes back just as you left them." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_BetterPerformanceOnLowPCs"><img src=".github/img/m-low-pc.jpg" alt="Better Performance. Don’t let the body pile slow you down." width="15%"></a>
+</p>
 
----
+<details>
+<summary><b>What each one does</b></summary>
 
-## Español
+- [LX Split Aim](https://github.com/litoxperaloca/LX_SplitAim). Hit the one crawling at your feet again.
+- [LX Bandits Split-Screen Fix](https://github.com/litoxperaloca/LX_BanditsSplit). Bandits finally know there are two of you.
+- [LX Extraction Mode Split-Screen + Gamepad](https://github.com/litoxperaloca/LX_Extraction_mode_Splitscreen_gamepad). Two go in. Two come out.
+- [LX Taxi Driver](https://github.com/litoxperaloca/LX_TaxiDriver). Call a cab in the middle of the apocalypse.
+- [LX A-Life Split-Screen Fix](https://github.com/litoxperaloca/LX_ALifeSplit). NPCs see both of you. And act on it.
+- [LX Coop Fixes](https://github.com/litoxperaloca/LX_CoopFixes). The one to install first.
+- [LX Heli Pack Split-Screen Fix](https://github.com/litoxperaloca/LX_HeliPackSplit). Player 2 gets to fly too.
+- [LX Joyride Split-Screen + Gamepad](https://github.com/litoxperaloca/LX_SPLITSCREEN_JOYRIDE). One drives. The other shoots from the roof.
+- [LX Split-Screen Quick Build](https://github.com/litoxperaloca/LX_SPLITSCREEN_CONTEXTMENU_BUILDING). Build without opening the giant window.
+- [LX Split-Screen Welcome Package](https://github.com/litoxperaloca/LX_SPLITSCREEN_WELCOME_PACKAGE). Shotgun, machete and backpack from minute one.
+- [LX Split-Screen Skills Boost](https://github.com/litoxperaloca/LX_SPLITSCREEN_SKILLS_IMPROVE). Start fighting, not grinding.
+- [LX NextGen NPC Split-Screen + Gamepad](https://github.com/litoxperaloca/LX_NextGenNPCSplit). Amy cooks for both of you.
+- [LX Revive Friend Split-Screen + Gamepad](https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_ReviveFriend). One button to get your friend back up.
+- [LX Yo Te Llevo Split-Screen + Gamepad](https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_YoTeLlevo). Leg wound? Get on my shoulder.
+- [LX Last Hospital Split-Screen + Gamepad](https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_LAST_HOSPITAL). One story, told to both of you.
+- [LX Theodore Split-Screen Fix](https://github.com/litoxperaloca/LX_TheodoreSplit). Your son finally sees both of you.
+- [LX NPC Bases Split-Screen Fix](https://github.com/litoxperaloca/LX_NPCBasesSplit). The map keeps filling up as you travel.
+- [LX HydeCo Underground Split-Screen Fix](https://github.com/litoxperaloca/LX_HydeCoSplit). Go down together. One mask each.
+- [LX Split-Screen Texture Optimizer](https://github.com/litoxperaloca/LX_SPLITSCREEN_TEXTURE_OPTIMIZER). A car shows up and the screen doesn’t freeze.
+- [LX Gunworks Split-Screen + Gamepad](https://github.com/litoxperaloca/LX_GunworksSplit). The grenade lands where you aim.
+- [LX Lifestyle Split-Screen + Gamepad](https://github.com/litoxperaloca/LX_LifestyleSplit). Dance together. The world already ended.
+- [LX ra's Body Mod Split-Screen Fix](https://github.com/litoxperaloca/LX_RasBodySplit). Player 2 comes back just as you left them.
+- [LX Better Performance on Low PCs](https://github.com/litoxperaloca/LX_BetterPerformanceOnLowPCs). Don’t let the body pile slow you down.
 
-*Juan de los Muertos, matamos a sus seres queridos. ¿En qué le puedo servir?* Un homenaje a la película cubana de 2011.
+</details>
 
-Llamá a Juan con cualquier radio **desde adentro de un edificio**. Una van viene manejando hasta tu calle, se bajan cuatro cubanos con AK-47, entran y matan a todos los zombis de ese edificio. Después Juan se te acerca y te cobra con cosas. Si no pagás, intentan matarte.
+Found a bug? [Tell me here](https://github.com/litoxperaloca/LX_JUAN_DE_LOS_MUERTOS/issues) and attach the end of your `console.txt` file.
 
-### Cómo se usa
+If these mods made your co-op run work, you can buy me a coffee.
 
-1. Estate adentro del edificio que querés limpiar, con un walkie o una radio prendida. Sirve cualquier radio que sirva para LX Taxi Driver, también las que están apoyadas en el mundo.
-2. Elegí **Llamar a Juan** en el menú circular (desde el de gestos, o con **F8**) o con clic derecho en la radio. Te dice la calle, el tiempo y la tarifa.
-3. Dejalos trabajar. Revisan todos los pisos. Lo que matás vos no se cobra.
-4. Juan va hasta donde estás y se abre la ventana de pago, con lo justo ya elegido. Lo que das va al baúl de la van.
+<a href="https://ko-fi.com/T2O829VMQJ"><img src=".github/img/b-cafe.en.svg" alt="Buy me a coffee"></a>
 
-### La cuenta
+### Credits
 
-15 fichas la visita y 2 por cada zombi que maten ellos, hasta 150. Las cosas valen lo mismo que en LX Taxi Driver: un fajo de 100 dólares son 10 fichas, un atado de cigarrillos 6. Lo que pagás de más queda para la próxima.
+A tribute to *Juan de los Muertos* (*Juan of the Dead*, 2011), the Cuban film by Alejandro Brugués. Not affiliated with its makers.
 
-Se puede pagar en partes, y los otros jugadores pueden poner lo suyo. Juan espera 90 segundos, sin contar el tiempo con la ventana abierta, y avisa dos veces. Si se le acaba la paciencia, si le decís que no o si te vas a más de 45 tiles, los cuatro van por vos, y no te atiende por 24 horas de juego. Las llaves de la van están en su cuerpo.
+The van uses a model from the game with a variant of its texture: that part belongs to The Indie Stone.
 
-Un tiro de más se perdona. El segundo, no.
+### License
 
-### Para tener en cuenta
+**CC0 1.0 Universal**, public domain. Do whatever you want with it: copy it, change it, put it in a modpack, publish it, sell it. No permission needed, no credit required (though it is always welcome). See [`LICENSE`](LICENSE).
 
-- Los cuatro tienen puntería, recarga y reflejos en 10. El AK-47 es de Guns of Marz; sin ese mod llevan el M16 del juego.
-- Hay una sola cuadrilla para todos los de la pantalla. Una opción le da a cada jugador la suya, en edificios distintos.
-- Un panel chico muestra en qué están, cuántos zombis eliminaron y cuántos quedan. Los cuadritos son los cuatro: verde a pie, gris en la van, rojo si cayó. Se mueve o se oculta desde el menú circular.
-- Si no llegan a un zombi en 15 segundos, prueba otro, después uno entra sin que lo vean y, si no hay forma, le tiran de lejos, salvo que lo apagues.
-- Se quedan siete minutos como mucho, y eso se puede cambiar. Si siguen llegando zombis, cobran lo hecho y se van.
-- El trabajo en curso se guarda con la partida.
-- El juego no dibuja a nadie dentro de los vehículos: los ves cuando se bajan.
-
-### Opciones
-
-Opciones → MODS → Juan de los Muertos:
-
-- Precio (0 a 300) y paciencia de Juan
-- Una cuadrilla por jugador
-- Limpiar también la calle, hasta 30 tiles alrededor del edificio
-- Tiempo máximo de trabajo, hasta 30 minutos o sin límite
-- Tirar de lejos a los zombis que no alcanzan, o dejarlos afuera de la cuenta
-- Horas sin atender tras una pelea, de 0 a 168
-- Si se quedan con la van cuando los matan
-- El panel, lo que gritan y la tecla
-
-### Controles
-
-Todo se puede hacer con mando, con mouse o con teclado y mouse, de uno a cuatro jugadores en una pantalla.
-
-| | Mando | Teclado y mouse |
-|---|---|---|
-| Menú circular | El de gestos (cruceta abajo), stick derecho y A, B vuelve | F8 o el de gestos, clic, clic derecho vuelve |
-| Pago | Cruceta, A suma uno, X todo o nada, LB elige solo, Y paga, B sale | Clic suma uno, clic derecho saca uno, botones de abajo; o flechas, Enter paga, Escape sale |
-
-### Requisitos
-
-- LX Taxi Driver 0.3.0 o más nuevo, que usa ZombieBuddy
-- [Bandits 2](https://steamcommunity.com/sharedfiles/filedetails/?id=3268487204)
-- Guns of Marz, opcional, para el AK-47
-
-Un jugador y pantalla dividida. No es para servidores en línea.
-
----
-
-## License
-
-[CC0 1.0](LICENSE)
+<p align="center"><sub>Mods made by <a href="https://github.com/litoxperaloca">litoxperaloca</a>, not affiliated with The Indie Stone. Project Zomboid is theirs, and each original mod belongs to its author.</sub></p>
